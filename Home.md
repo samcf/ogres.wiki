@@ -1,5 +1,3 @@
-## About
-
 ogre.tools is a virtual tabletop designed to help you run your Dungeons & Dragons 5th Edition games. It runs in your browser and stores your data locally - no sign-ups required! It's currently in **alpha** which means there's probably bugs.
 
 [https://ogre.tools](https://ogre.tools)
@@ -19,4 +17,4 @@ ogre.tools is a virtual tabletop designed to help you run your Dungeons & Dragon
 ogre.tools was designed as a light-weight alternative to some of the heavier virtual tabletops on the market. It is intended to be **quickly setup and torn down**. Although your data should live as long as you use the same computer and browser, please consider it to be volatile until I implement support for exporting it to a file.
 
 ## Support
-Having an issue? Most of the time issues can be resolved by clearing your local browser data. Otherwise please feel free to email me at [mail@samcf.me](mailto:mail@samcf.me) or opening a question on the [discussions page](https://github.com/samcf/ogre.tools/discussions).
+Having an issue? Most of the time issues can be resolved by clearing your local browser data. Otherwise please feel free to email me at [mail@samcf.me](mailto:mail@samcf.me) or open a question on the [discussions page](https://github.com/samcf/ogre.tools/discussions).
