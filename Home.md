@@ -7,6 +7,7 @@ ogre.tools is a virtual tabletop designed to help you run your Dungeons & Dragon
 - Manage multiple workspaces
 - Built-in initiative tracker
 - Pop-out window for use with screen sharing
+- Versioning helps keep your work safe when new updates are rolled out
 
 ## Keyboard & Mouse Shortcuts
 - Hold `Shift` and drag to select multiple tokens.
