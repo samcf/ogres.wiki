@@ -25,5 +25,7 @@ The DM can pause the player window by clicking the pause button or pressing `P`.
 ### Disclaimer
 ogre.tools was designed as a light-weight alternative to some of the heavier virtual tabletops on the market. It is intended to be **quickly setup and torn down**. Although your data should live as long as you use the same computer and browser, please consider it to be volatile until I implement support for exporting it to a file.
 
+It is heavily inspired by [Owlbear Rodeo](https://www.owlbear.rodeo/) which I recommend trying!
+
 ### Support
 Having an issue? Most of the time issues can be resolved by clearing your local browser data. Otherwise please feel free to email me at [mail@samcf.me](mailto:mail@samcf.me) or open a question on the [discussions page](https://github.com/samcf/ogre.tools/discussions).
