@@ -17,6 +17,7 @@ ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Drag
 - `Delete` will remove selected tokens and shapes.
 - `Space` collapses and opens the right panel.
 - `S`, `R`, `1`, `2`, `3`, and `4` change your drawing modes.
+- `W` toggles the player window.
 - `P` while the player window is active will pause updates.
 
 ### Player Window
