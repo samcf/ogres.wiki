@@ -6,10 +6,9 @@ ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Drag
 - Simple lighting system
 - Manage multiple workspaces
 - Built-in initiative tracker
-- Pop-out window for use with screen sharing
-- Draw basic shapes then move them around
-- Time of day color filters
+- Player-view window shareable over Discord, Zoom, etc
 - Versioned releases help keep your work safe
+- Free and open-source forever
 
 ### Keyboard & Mouse Shortcuts
 - Hold `Shift` and drag to select multiple tokens.
