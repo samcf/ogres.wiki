@@ -6,6 +6,7 @@ ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Drag
 - Simple lighting system
 - Manage multiple workspaces
 - Built-in initiative tracker
+- Masking (fog of war) tool
 - Player-view window shareable over Discord, Zoom, etc
 - Versioned releases help keep your work safe
 - Free and open-source forever
@@ -26,7 +27,6 @@ The player window is a pop-out view that is designed to be shared over video sha
 The DM can pause the player window by clicking the pause button or pressing `P`. Any changes you make on your window won't be reflected in the player window until syncing is resumed. This is a good time to setup a surprise attack by vicious goblins! Resume action by clicking play or pressing `P` again.
 
 ### Roadmap
-- Fog tool for hiding and revealing portions of your map
 - Export and import data
 - Better user interface and experience
 - ...and more!
