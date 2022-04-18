@@ -31,6 +31,7 @@ The DM can pause the player window by clicking the pause button or pressing `P`.
 ### Roadmap
 - Multiplayer sessions
 - Export and import data
+- Hexagons and other grid options
 - Better user interface and experience
 - ...and more!
 
