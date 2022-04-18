@@ -16,7 +16,7 @@ ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Drag
 - `Mousewheel` to zoom in and out.
 - `Delete` will remove selected tokens and shapes.
 - `Space` collapses and opens the right panel.
-- `S`, `R`, `1`, `2`, `3`, `4, and `5` change your drawing modes.
+- `S`, `R`, `1`, `2`, `3`, `4`, and `5` change your drawing modes.
 - `G` toggles grid visibility.
 - `F` enables the mask drawing polygon tool.
 - `T` to toggle drawn masks on or off.
