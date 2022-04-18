@@ -15,9 +15,10 @@ ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Drag
 - `Mousewheel` to zoom in and out.
 - `Delete` will remove selected tokens and shapes.
 - `Space` collapses and opens the right panel.
-- `S`, `R`, `1`, `2`, `3`, and `4` change your drawing modes.
-- `W` toggles the player window.
-- `P` while the player window is active will pause updates.
+- `S`, `R`, `1`, `2`, `3`, `4, and `5` change your drawing modes.
+- `F` enables the mask (fog of war) drawing polygon tool.
+- `T` to toggle drawn masks on or off.
+- `X` to remove drawn masks.
 
 ### Player Window
 The player window is a pop-out view that is designed to be shared over video sharing apps like Discord or Zoom. Any updates to the scene on the original window will be synced to the player window. Hidden tokens and parts of the scene that haven't been revealed by light won't be visible on this window.
