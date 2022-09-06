@@ -3,11 +3,11 @@ ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Drag
 [https://ogre.tools](https://ogre.tools)
 
 ### Features
+- Multiplayer sessions
 - Simple lighting system
 - Manage multiple workspaces
 - Built-in initiative tracker
-- Masking (fog of war) tool
-- Player-view window shareable over Discord, Zoom, etc
+- Masking/fog tool
 - Versioned releases help keep your work safe
 - Free and open-source forever
 
@@ -29,8 +29,8 @@ The player window is a pop-out view that is designed to be shared over video sha
 The DM can pause the player window by clicking the pause button. Any changes you make on your window won't be reflected in the player window until syncing is resumed. This is a good time to setup a surprise attack by vicious goblins! Resume action by clicking play.
 
 ### Roadmap
-- Multiplayer sessions
 - Export and import data
+- Better multiplayer experience
 - Hexagons and other grid options
 - Better user interface and experience
 - ...and more!
@@ -38,7 +38,7 @@ The DM can pause the player window by clicking the pause button. Any changes you
 ### Disclaimer
 ogre.tools was designed as a light-weight alternative to some of the heavier virtual tabletops on the market. It is intended to be **quickly setup and torn down**. Although your data should live as long as you use the same computer and browser, please consider it to be volatile until I implement support for exporting it to a file.
 
-It is heavily inspired by [Owlbear Rodeo](https://www.owlbear.rodeo/) which I recommend trying!
+It is heavily inspired by [Owlbear Rodeo](https://www.owlbear.app/) which I recommend trying!
 
 ### Support
 Having an issue? Most of the time issues can be resolved by clearing your local browser data. Otherwise please feel free to email me at [mail@samcf.me](mailto:mail@samcf.me) or open a question on the [discussions page](https://github.com/samcf/ogre.tools/discussions).
