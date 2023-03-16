@@ -3,12 +3,12 @@ ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Drag
 [https://ogres.app](https://ogres.app)
 
 ### Features
-- Multiplayer sessions
-- Simple lighting system
-- Manage multiple workspaces
-- Built-in initiative tracker
+- Multiplayer
+- Basic lighting
+- Multiple workspaces
+- Initiative tracker
 - Masking/fog tool
-- Versioned releases help keep your work safe
+- Versioned releases
 - Free and open-source forever
 
 ### Keyboard & Mouse Shortcuts
@@ -18,7 +18,6 @@ ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Drag
 - `Space` collapses and opens the right panel.
 - `Esc` to clear the current selection.
 - `S`, `R`, `1`, `2`, `3`, `4`, and `5` change your drawing modes.
-- `G` toggles grid visibility.
 - `F` enables the mask drawing polygon tool.
 - `T` to toggle drawn masks on or off.
 - `X` to remove drawn masks.
