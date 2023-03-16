@@ -1,4 +1,4 @@
-ogre.tools is a virtual tabletop designed to help you run your **Dungeons & Dragons 5th Edition** games. It runs in your browser and stores your data locally - no sign-ups required!
+ogres.app is a virtual tabletop designed to help you run your **Dungeons & Dragons 5th Edition** games. It runs in your browser and stores your data locally - no sign-ups required!
 
 [https://ogres.app](https://ogres.app)
 
