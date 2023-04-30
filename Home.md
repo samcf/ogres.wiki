@@ -3,13 +3,11 @@ ogres.app is a virtual tabletop designed to help you run your **Dungeons & Drago
 [https://ogres.app](https://ogres.app)
 
 ## Features
-- Multiplayer
-- Basic lighting
-- Multiple workspaces
-- Initiative tracker
-- Masking/fog tool
-- Versioned releases
-- Free and open-source forever
+- Instantly start preparing your dungeons with no sign-ups or ads.
+- Start an online lobby for your friends.
+- Prepare and manage multiple scenes at once.
+- Built-in initiative tracker with helpful controls for quick combat.
+- Minimal rules knowledge makes it easy to use for other systems.
 
 ## Keyboard & Mouse Shortcuts
 - Hold `Shift` and drag to select multiple tokens.
