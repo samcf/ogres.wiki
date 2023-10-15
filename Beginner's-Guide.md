@@ -1,7 +1,7 @@
 This is a brief guide to help begin setting up your first scene.
 
 1. **Setup a New Scene**
-    - Expand the `Scenes` section from the panel to the right.
+    - Expand the `Scenes` section from the panel to the right
     - Press the `Select Files` button and upload the image from your computer
     - Select the uploaded image from the gallery to use it in the current scene
 2. **Place Tokens on the Scene**
