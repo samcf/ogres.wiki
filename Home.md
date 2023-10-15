@@ -1,13 +1,14 @@
-ogres.app is a virtual tabletop designed to help you run your **Dungeons & Dragons 5th Edition** games. It runs in your browser and stores your data locally - no sign-ups required!
+Ogres is a virtual tabletop designed to help you run your online tabletop games. It runs in your browser and stores your data locally - no sign-ups required!
 
 [https://ogres.app](https://ogres.app)
 
 ## Features
-- Instantly start preparing your dungeons with no sign-ups or ads.
-- Start an online lobby for your friends.
-- Prepare and manage multiple scenes at once.
-- Built-in initiative tracker with helpful controls for quick combat.
-- Minimal rules knowledge makes it easy to use for other systems.
+- Instantly start preparing your game; no sign-ups or ads
+- Start an online collaborative session for your friends
+- Prepare and manage multiple scenes at once
+- Built-in initiative tracker for streamlined encounters
+- Adjust time of day between day, dusk, and midnight
+- Easy to use for other game systems
 
 ## Keyboard & Mouse Shortcuts
 - Hold `Shift` and drag to select multiple tokens.
@@ -26,16 +27,12 @@ The player window is a pop-out view that is designed to be shared over video sha
 The DM can pause the player window by clicking the pause button. Any changes you make on your window won't be reflected in the player window until syncing is resumed. This is a good time to setup a surprise attack by vicious goblins! Resume action by clicking play.
 
 ## Roadmap
-- Export and import data
-- Better multiplayer experience
-- Hexagons and other grid options
-- Better user interface and experience
-- ...and more!
-
-## Disclaimer
-ogres.app was designed as a light-weight alternative to some of the heavier virtual tabletops on the market. It is intended to be **quickly setup and torn down**. Although your data should live as long as you use the same computer and browser, please consider it to be volatile until I implement support for exporting it to a file.
-
-It is heavily inspired by [Owlbear Rodeo](https://www.owlbear.app/) which I recommend trying!
+- Realtime sync for tokens and shapes
+- Improved multiplayer user experience
+- More ways to pan camera around
+- Draw move distance when dragging tokens
+- Better grid alignment options
+- Better experience when drawing shapes
 
 ## Support
-Having an issue? Most of the time issues can be resolved by clearing your local browser data. Otherwise please feel free to email me at [mail@samcf.me](mailto:mail@samcf.me) or open a question on the [discussions page](https://github.com/samcf/ogres/discussions).
+Please feel free to email me at [mail@samcf.me](mailto:mail@samcf.me) or open a question on the [discussions page](https://github.com/samcf/ogres/discussions).
