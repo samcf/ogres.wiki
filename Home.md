@@ -14,7 +14,6 @@ Check out the [[Beginner's Guide|Beginner's Guide]] for a brief introduction to 
 - Hold `Shift` and drag to select multiple tokens.
 - `Mousewheel` to zoom in and out.
 - `Delete` or `Backspace` will remove selected tokens and shapes.
-- `Space` collapses and opens the right panel.
 - `Esc` to clear the current selection.
 - `S`, `R`, `1`, `2`, `3`, `4`, and `5` change your drawing modes.
 - `F` enables the mask drawing polygon tool.
