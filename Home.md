@@ -1,7 +1,5 @@
 Ogres is a virtual tabletop designed to help you quickly setup your online tabletop games. It runs in your browser and stores your data locally - no sign-ups required!
 
-Check out the [[Beginner's Guide|Beginner's Guide]] for a brief introduction to the basics.
-
 ### Features
 - Instantly start preparing your game; no sign-ups or ads
 - Start an online collaborative session for your friends
