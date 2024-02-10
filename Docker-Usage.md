@@ -10,6 +10,8 @@ Three images are included: `frontend`, `backend`, and `nginx`. The [frontend ima
 - `MODE` - Must be set to either `release` or `watch`. The `release` mode will produce a production build of the client application, whereas the `watch` mode will produce a developmental client build with support for hot reloading.
 - `SERVER_SOCKET_URL` - Declares the WebSocket URL for both the `frontend` and `nginx`. Within the `frontend` image, the URL will be the one accessed by the user's browser; in production settings you should set this to your domain (i.e., `wss://ogres.domain.com/ws`). In the `nginx` image, this URL will point to the backend container's exposed port (i.e., `http://backend:8090/ws`).
 
+# Running the Environment
+
 ## Development Mode
 
 To start the environment in development mode, ensure that the `MODE` argument is set to `watch`. Then, run the following command in your terminal:
@@ -44,7 +46,7 @@ To delete the Docker compose environment and remove the generated images and vol
 docker compose down --rmi local -v
 ```
 
-# Running Your Own Instance
+# Hosting a Production Instance
 
 These instructions briefly describe how to run your own production instance of Ogres. In addition to `docker`, you will need `certbot` and `nginx` installed on the host machine for this example. 
 
