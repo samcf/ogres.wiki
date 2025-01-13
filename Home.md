@@ -5,7 +5,7 @@ Ogres is a virtual tabletop designed to help you quickly setup your online table
 - Start an online collaborative session for your friends
 - Prepare and manage multiple scenes at once
 - Built-in initiative tracker for streamlined encounters
-- Adjust time of day between day, dusk, and midnight
+- Save and restore your work with backups
 - Easy to use for other game systems
 
 ### Keyboard & Mouse Shortcuts
@@ -24,12 +24,10 @@ The player window is a pop-out view that is designed to be shared over video sha
 The DM can pause the player window by clicking the pause button. Any changes you make on your window won't be reflected in the player window until syncing is resumed. This is a good time to setup a surprise attack by vicious goblins! Resume action by clicking play.
 
 ### Roadmap
-- Realtime sync for tokens and shapes
-- Improved multiplayer user experience
-- More ways to pan camera around
+- Describe elements of the scene with notes
+- Display connected users on the scene
+- Add links to tokens and token images
 - Draw move distance when dragging tokens
-- Better grid alignment options
-- Better experience when drawing shapes
 
 ### Support
 Please feel free to email me at [mail@samcf.me](mailto:mail@samcf.me) or open a question on the [discussions page](https://github.com/samcf/ogres/discussions).
